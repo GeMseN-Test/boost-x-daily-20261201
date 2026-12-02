@@ -26,10 +26,10 @@ four posts; the top 50 share $100.
 
 | # | Post URL | Quotes |
 |---|----------|--------|
-| 1 | _to be filled after posting_ | [@makefunai/status/2127044154693984262](https://x.com/makefunai/status/2127044154693984262) |
-| 2 | _to be filled after posting_ | [@makefunai/status/2127104047454748981](https://x.com/makefunai/status/2127104047454748981) |
-| 3 | _to be filled after posting_ | [@makefunai/status/2127164702958498053](https://x.com/makefunai/status/2127164702958498053) |
-| 4 | _to be filled after posting_ | _newest @makefunai pool post at posting time_ |
+| 1 | [x.com/xroot80/status/2127942676645556388](https://x.com/xroot80/status/2127942676645556388) | [@makefunai/status/2127044154693984262](https://x.com/makefunai/status/2127044154693984262) |
+| 2 | [x.com/xroot80/status/2127943493062664425](https://x.com/xroot80/status/2127943493062664425) | [@makefunai/status/2127104047454748981](https://x.com/makefunai/status/2127104047454748981) |
+| 3 | [x.com/xroot80/status/2127944382368317484](https://x.com/xroot80/status/2127944382368317484) | [@makefunai/status/2127164702958498053](https://x.com/makefunai/status/2127164702958498053) |
+| 4 | [x.com/xroot80/status/2127945206981095478](https://x.com/xroot80/status/2127945206981095478) | [@makefunai/status/2127815299768492175](https://x.com/makefunai/status/2127815299768492175) |
 
 ## Running
 

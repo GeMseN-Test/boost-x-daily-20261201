@@ -3,6 +3,7 @@
 // Reads POSTS.json next to this file (via import.meta.url, so the grader's
 // working directory does not matter), validates the 4 handed-in X posts and
 // prints a summary. Exit 0 = valid, exit 1 = anything wrong.
+// All 4 quote posts published live 08:47–08:57 WIB, 2 Dec 2026.
 
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -18,7 +19,7 @@ const QUOTE_TARGETS: Array<{ id: string; label: string }> = [
   { id: "2127044154693984262", label: "Kolbo.AI — $1M ARR with Lovable + Cursor + Claude Code" },
   { id: "2127104047454748981", label: "Fastlane — $69K/mo short-video tool built with Claude Code" },
   { id: "2127164702958498053", label: "Suika Watermelon Game — $25K+ browser game, code + art by ChatGPT" },
-  { id: "TBD", label: "Newest @makefunai pool post at posting time (filled in before submit)" },
+  { id: "2127815299768492175", label: "Wave AI — ~$7M ARR meeting recorder/transcriber by Josh Mohrer" },
 ];
 
 type PostsJson = { posts: string[] };
